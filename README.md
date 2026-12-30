@@ -26,10 +26,4 @@ Install Node.js 22+ and MongoDB. Run npm install in both server and client. In s
 Run npm run dev in server, then in client using a second terminal. Open http://localhost:5173.
 
 **8 and 9. Code0**
-Install the extension, do these tasks, then record what really happened:
-
-Task	Ask Code0	Check yourself
-Understand the app	"Explain the status workflow in incidentController.js"	Try an invalid change in the tests
-Add a feature	"Add search by title to the incident list, in API and React"	Search with matching, empty and special-character text
-Testing	"Write Jest tests for the title search"	Run npm test
-Security	"Add rate limiting to the login route"	Make repeated wrong logins and confirm they're blocked
+I used the Code0 VS Code extension to understand, extend and test my Incident Tracker. First, I asked it to explain the status workflow in the backend. It helped me understand what I learned, and I verified this by what I checked. Second, I used it to add title search to the incident list. It suggested what it produced, and after testing with different inputs I what you changed or fixed. Third, I asked it to write tests for the search. I reviewed them and ran npm test, which showed result. Finally, I used it to add rate limiting to the login route and confirmed that what happened after repeated wrong logins. Overall, Code0 helped me with main benefit, but I still needed to check a limitation you noticed.
