@@ -1,5 +1,5 @@
 # Incident_tracker
-Incident_tracker
+
 **1. Name and description**
 
 Incident Tracker is a MERN application that helps a team log service incidents, assign them, record progress and see how long resolution takes.
