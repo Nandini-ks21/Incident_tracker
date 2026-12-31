@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Incident Tracker
 
 A MERN application that lets a team log service incidents, assign them, record progress and see how long resolution takes.
